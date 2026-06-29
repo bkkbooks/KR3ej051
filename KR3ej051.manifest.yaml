@@ -1,0 +1,1500 @@
+canonical_identifier: bkk:krp/KR3ej051/v1
+canonical_location: https://kanripo.org/bkk/KR3ej051/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 專治麻痧初編
+  identifiers:
+    krp: KR3ej051
+  tags:
+    kr-categories: KR3ej
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej051.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ej051_000.yaml, hash: 'sha256:4e95a77051be9a33db0f3d9b38ce6df0ce35f752abe5937c10d75bd622f72172'}
+  - {seq: 1, filename: KR3ej051_001.yaml, hash: 'sha256:a9f3c37fd921c25f72f9e635de08608b26b1e7ad02a4ff50c5c5d31824f71cc1'}
+  - {seq: 0, filename: KR3ej051_000.yaml, hash: 'sha256:4e95a77051be9a33db0f3d9b38ce6df0ce35f752abe5937c10d75bd622f72172'}
+  - {seq: 2, filename: KR3ej051_002.yaml, hash: 'sha256:fb445e9120ececbd4dcbf6242ac40239b81922891c87e97b72905d81672f3c04'}
+  - {seq: 3, filename: KR3ej051_003.yaml, hash: 'sha256:6516763753acad0157fa49e67bc5e2b1f7564063e54ae36cddd366028d04847e'}
+  - {seq: 4, filename: KR3ej051_004.yaml, hash: 'sha256:27b3631c67b861ac4d6799c03141b0a42b25ea57b823db132ae604fb6977066d'}
+  - {seq: 5, filename: KR3ej051_005.yaml, hash: 'sha256:7c5236cbbcd1110c45feaa832890eb777d276c83efaf77dfd6d9b15508ef775f'}
+  - {seq: 6, filename: KR3ej051_006.yaml, hash: 'sha256:439d2cefb72c778d85a6156c9d24304c6f4affb7db2d6e1a4e16a6aa7dab54b3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ej051_000.markers.yaml, hash: 'sha256:4de651bc06e0321bc0bb623675033cd7c5d024d9db59f57c53cf1945430d30de'}
+  - {seq: 1, role: markers, filename: assets/KR3ej051_001.markers.yaml, hash: 'sha256:5b5b7cb9eecdeda301327007a182764b15d5a2cffb5e112163603a5b603710c8'}
+  - {seq: 2, role: markers, filename: assets/KR3ej051_002.markers.yaml, hash: 'sha256:3147ff65f18912a13bf95cb08c58aa3a02b405c390786e9cb71e3deaf7f0d6bc'}
+  - {seq: 3, role: markers, filename: assets/KR3ej051_003.markers.yaml, hash: 'sha256:fad0d00816662afc57ef6eda63021bc3a29e1f0aad0ba340c826e05e609f1f01'}
+  - {seq: 4, role: markers, filename: assets/KR3ej051_004.markers.yaml, hash: 'sha256:25b30e08c911e888a363e83e69dbe87bdf7b17f8fd7aa23e5986c5d838b37458'}
+  - {seq: 5, role: markers, filename: assets/KR3ej051_005.markers.yaml, hash: 'sha256:fe3eb015a17ce2ef7bde7926e6fde1bc7cd246a566185397f8f8fb32bbbccb0b'}
+  - {seq: 6, role: markers, filename: assets/KR3ej051_006.markers.yaml, hash: 'sha256:068831a774a9c10a5ca7ab071fdaeda18af8d598da1373df35e178f1fa8aa565'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ej051_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 236
+  label: 引言
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4211
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 4149
+  label: 御纂醫宗金鑑疹門心法要訣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d2
+    span:
+    - body
+    - 14
+    - 230
+  label: 疹原
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d3
+    span:
+    - body
+    - 230
+    - 398
+  label: 麻疹輕重
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d4
+    span:
+    - body
+    - 398
+    - 551
+  label: 麻疹主治大法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d5
+    span:
+    - body
+    - 551
+    - 795
+  label: 麻疹未出證治
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d6
+    span:
+    - body
+    - 795
+    - 1160
+  label: 麻疹見形證治
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d7
+    span:
+    - body
+    - 1160
+    - 1536
+  label: 麻疹收沒證治
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d8
+    span:
+    - body
+    - 1536
+    - 1771
+  label: 身熱不退
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d9
+    span:
+    - body
+    - 1771
+    - 1988
+  label: 煩渴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d10
+    span:
+    - body
+    - 1988
+    - 2138
+  label: 譫妄
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d11
+    span:
+    - body
+    - 2138
+    - 2378
+  label: 喘急
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d12
+    span:
+    - body
+    - 2378
+    - 2556
+  label: 咳嗽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d13
+    span:
+    - body
+    - 2556
+    - 2785
+  label: 喉痛
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d14
+    span:
+    - body
+    - 2785
+    - 2967
+  label: 失音
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d15
+    span:
+    - body
+    - 2967
+    - 3087
+  label: 嘔吐
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d16
+    span:
+    - body
+    - 3087
+    - 3198
+  label: 瀉泄
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d17
+    span:
+    - body
+    - 3198
+    - 3365
+  label: 痢疾
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d18
+    span:
+    - body
+    - 3365
+    - 3515
+  label: 腹痛
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d19
+    span:
+    - body
+    - 3515
+    - 3702
+  label: 衄血
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d20
+    span:
+    - body
+    - 3702
+    - 3808
+  label: 瘙疹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d21
+    span:
+    - body
+    - 3808
+    - 3968
+  label: 蓋痘疹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3.d2d22
+    span:
+    - body
+    - 3968
+    - 4149
+  label: 癮疹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ej051_jc_001-d3d3
+    span:
+    - body
+    - 4149
+    - 4211
+  label: 附司天掌訣歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej051_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 916
+  label: 專治麻痧述古編敘
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 9574
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d2
+    span:
+    - body
+    - 2
+    - 3262
+  label: 錢氏小兒藥證直訣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d2d2
+    span:
+    - body
+    - 10
+    - 197
+  label: 小兒脈法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d2d3
+    span:
+    - body
+    - 197
+    - 228
+  label: 面部證
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d2d4
+    span:
+    - body
+    - 228
+    - 282
+  label: 目部證
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d2d5
+    span:
+    - body
+    - 282
+    - 624
+  label: 五臟虛實寒熱
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d2d6
+    span:
+    - body
+    - 624
+    - 3262
+  label: 五臟瘡疹證治
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d3
+    span:
+    - body
+    - 3262
+    - 7216
+  label: 董氏小兒斑疹備急方論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d4
+    span:
+    - body
+    - 3280
+    - 3535
+  label: 序
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d5
+    span:
+    - body
+    - 3535
+    - 3763
+  label: 自序
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d6
+    span:
+    - body
+    - 3763
+    - 4707
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d7
+    span:
+    - body
+    - 4707
+    - 6889
+  label: 藥方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d8
+    span:
+    - body
+    - 6889
+    - 6972
+  label: 附閻氏方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5.d3d9
+    span:
+    - body
+    - 6972
+    - 7216
+  label: 後序
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d4
+    span:
+    - body
+    - 7216
+    - 9047
+  label: 朱氏翼中類證活人書
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d5
+    span:
+    - body
+    - 9047
+    - 9413
+  label: 許白沙先生論小兒病脈
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d6
+    span:
+    - body
+    - 9413
+    - 9489
+  label: 郭白雲先生論痘疹三不宜
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej051_jc_002-d5d7
+    span:
+    - body
+    - 9489
+    - 9574
+  label: 王海藏先生論痘疹出不快
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 24612
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 1037
+  label: 繆氏廣筆記幼科
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d2d2
+    span:
+    - body
+    - 9
+    - 214
+  label: 痧疹論並治法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d2d3
+    span:
+    - body
+    - 214
+    - 1037
+  label: 痧疹續論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d3
+    span:
+    - body
+    - 1037
+    - 2485
+  label: 聶氏活幼心法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d3d30
+    span:
+    - body
+    - 2271
+    - 2485
+  label: 麻疹避忌附
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d4
+    span:
+    - body
+    - 2485
+    - 3985
+  label: 翁氏痘疹金鏡綠許宣治註釋
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d4d20
+    span:
+    - body
+    - 3165
+    - 3516
+  label: 麻疹辯疑賦
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d4d21
+    span:
+    - body
+    - 3516
+    - 3985
+  label: 麻疹輕重不治要訣
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d5
+    span:
+    - body
+    - 3985
+    - 9612
+  label: 朱氏痘疹傳心錄
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d5d4
+    span:
+    - body
+    - 3997
+    - 5343
+  label: 疹
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d5d5
+    span:
+    - body
+    - 5343
+    - 8143
+  label: 附治驗
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d5d6
+    span:
+    - body
+    - 8143
+    - 8871
+  label: 附婦人出疹治驗
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d5d7
+    span:
+    - body
+    - 8871
+    - 9371
+  label: 附治驗
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d5d8
+    span:
+    - body
+    - 9371
+    - 9612
+  label: 附治驗
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d6
+    span:
+    - body
+    - 9612
+    - 14572
+  label: 秦氏痘疹折衷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d2
+    span:
+    - body
+    - 9618
+    - 10259
+  label: 痧疹總論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d3
+    span:
+    - body
+    - 10259
+    - 10799
+  label: 痧疹發熱證治
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d4
+    span:
+    - body
+    - 10799
+    - 11172
+  label: 疹子不出證治
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d5
+    span:
+    - body
+    - 11172
+    - 12242
+  label: 疹子出見證治
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d6
+    span:
+    - body
+    - 12242
+    - 13860
+  label: 疹子出後證治
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d7
+    span:
+    - body
+    - 13860
+    - 14100
+  label: 疹子不治證
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d6d8
+    span:
+    - body
+    - 14100
+    - 14572
+  label: 疹子輕重不治證
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d7
+    span:
+    - body
+    - 14572
+    - 22490
+  label: 張氏痘疹詮
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d2
+    span:
+    - body
+    - 14577
+    - 14727
+  label: 麻疹述原
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d3
+    span:
+    - body
+    - 14727
+    - 14865
+  label: 名義
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d4
+    span:
+    - body
+    - 14865
+    - 15021
+  label: 疹逆順
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d5
+    span:
+    - body
+    - 15021
+    - 15150
+  label: 疹脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d6
+    span:
+    - body
+    - 15150
+    - 15754
+  label: 疹證
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d7
+    span:
+    - body
+    - 15754
+    - 16279
+  label: 疹期
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d8
+    span:
+    - body
+    - 16279
+    - 16702
+  label: 麻疹初熱
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d9
+    span:
+    - body
+    - 16702
+    - 17352
+  label: 疹出沒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d10
+    span:
+    - body
+    - 17352
+    - 17632
+  label: 疹形色
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d11
+    span:
+    - body
+    - 17632
+    - 17694
+  label: 疹涕
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d12
+    span:
+    - body
+    - 17694
+    - 17800
+  label: 疹吉凶
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d13
+    span:
+    - body
+    - 17800
+    - 19050
+  label: 總論治法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d14
+    span:
+    - body
+    - 19050
+    - 19380
+  label: 疹禁忌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d15
+    span:
+    - body
+    - 19380
+    - 19553
+  label: 疹喘嗽
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d16
+    span:
+    - body
+    - 19553
+    - 20154
+  label: 疹吐瀉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d17
+    span:
+    - body
+    - 20154
+    - 20331
+  label: 疹飲食
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d18
+    span:
+    - body
+    - 20331
+    - 20380
+  label: 疹飲水
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d19
+    span:
+    - body
+    - 20380
+    - 20437
+  label: 疹渴
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d20
+    span:
+    - body
+    - 20437
+    - 20504
+  label: 疹汗衄
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d21
+    span:
+    - body
+    - 20504
+    - 20585
+  label: 疹躁妄狂亂
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d22
+    span:
+    - body
+    - 20585
+    - 20690
+  label: 疹咽痛
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d23
+    span:
+    - body
+    - 20690
+    - 20768
+  label: 疹唇口瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d24
+    span:
+    - body
+    - 20768
+    - 20839
+  label: 疹腹痛
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d25
+    span:
+    - body
+    - 20839
+    - 21544
+  label: 疹後諸證
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d26
+    span:
+    - body
+    - 21544
+    - 22381
+  label: 附麻疹
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d7d27
+    span:
+    - body
+    - 22381
+    - 22490
+  label: 水痘
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d8
+    span:
+    - body
+    - 22490
+    - 23614
+  label: 周氏慎齋遺書
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d9
+    span:
+    - body
+    - 23614
+    - 23949
+  label: 吳氏溫疫論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6d10
+    span:
+    - body
+    - 23949
+    - 24612
+  label: 費氏救偏瑣言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej051_jc_003-d6.d10d2
+    span:
+    - body
+    - 23955
+    - 24612
+  label: 懷娠出疹治驗
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 15390
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d2
+    span:
+    - body
+    - 2
+    - 2934
+  label: 許氏橡村痘疹訣
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d2d2
+    span:
+    - body
+    - 9
+    - 1711
+  label: 麻疹要略
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d2d3
+    span:
+    - body
+    - 1711
+    - 2934
+  label: 麻後余義
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d3
+    span:
+    - body
+    - 2934
+    - 3692
+  label: 許氏怡堂散記
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d3d2
+    span:
+    - body
+    - 2940
+    - 3692
+  label: 風痰七條
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d4
+    span:
+    - body
+    - 3692
+    - 4478
+  label: 怡堂散記續編
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d4d2
+    span:
+    - body
+    - 3698
+    - 4478
+  label: 麻證續言
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d5
+    span:
+    - body
+    - 4478
+    - 5007
+  label: 陳氏幼幼集成
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d5d2
+    span:
+    - body
+    - 4484
+    - 5007
+  label: 萬氏痘麻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d5.d2d2
+    span:
+    - body
+    - 4488
+    - 5007
+  label: 麻疹骨髓賦
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d6
+    span:
+    - body
+    - 5007
+    - 9100
+  label: 陳氏飛霞刪潤萬氏原本
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d6d2
+    span:
+    - body
+    - 5017
+    - 9100
+  label: 麻疹證治
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d7
+    span:
+    - body
+    - 9100
+    - 9403
+  label: 夏氏幼科鐵鏡
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d7d2
+    span:
+    - body
+    - 9106
+    - 9403
+  label: 麻證
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d8
+    span:
+    - body
+    - 9403
+    - 12192
+  label: 朱氏痘疹定論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d8d2
+    span:
+    - body
+    - 9409
+    - 10442
+  label: 麻疹
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d8d3
+    span:
+    - body
+    - 10442
+    - 10714
+  label: 出疹家有四大忌
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d8d4
+    span:
+    - body
+    - 10714
+    - 12192
+  label: 醫疹家有三大忌
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d9
+    span:
+    - body
+    - 12192
+    - 12681
+  label: 張氏侶山堂類辨
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d9d2
+    span:
+    - body
+    - 12199
+    - 12681
+  label: 疹論古名疹今名瘄
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d10
+    span:
+    - body
+    - 12681
+    - 13149
+  label: 閻氏胎產心法
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d10d2
+    span:
+    - body
+    - 12687
+    - 13149
+  label: 妊娠麻疹論
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7d11
+    span:
+    - body
+    - 13149
+    - 15390
+  label: 強氏痘疹寶筏
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej051_jc_004-d7.d11d2
+    span:
+    - body
+    - 13155
+    - 15390
+  label: 麻疹論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 7005
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d2
+    span:
+    - body
+    - 2
+    - 412
+  label: 汪氏醫林纂要麻疹部
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d3
+    span:
+    - body
+    - 412
+    - 1621
+  label: 葉氏幼科要略
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d3d2
+    span:
+    - body
+    - 418
+    - 1294
+  label: 看三關法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d3d3
+    span:
+    - body
+    - 1294
+    - 1621
+  label: 附案
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d4
+    span:
+    - body
+    - 1621
+    - 1878
+  label: 李氏爛喉痧論
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d4d2
+    span:
+    - body
+    - 1627
+    - 1878
+  label: 吳醫匯講
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d5
+    span:
+    - body
+    - 1878
+    - 2306
+  label: 祖氏鴻範爛喉丹痧治宜論
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d6
+    span:
+    - body
+    - 2306
+    - 3695
+  label: 屠氏疏村論白㾦
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d7
+    span:
+    - body
+    - 3695
+    - 4835
+  label: 陸氏世補齋醫書
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d7d2
+    span:
+    - body
+    - 3702
+    - 4243
+  label: 丹痧斑疹辨
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d7d3
+    span:
+    - body
+    - 4243
+    - 4309
+  label: 附不謝方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d7d4
+    span:
+    - body
+    - 4309
+    - 4835
+  label: 附案
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8d8
+    span:
+    - body
+    - 4835
+    - 7005
+  label: 顧氏丹痧經驗闡解
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d8d2
+    span:
+    - body
+    - 4843
+    - 5497
+  label: 總論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d8d3
+    span:
+    - body
+    - 5497
+    - 6258
+  label: 論證治
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ej051_jc_005-d8.d8d4
+    span:
+    - body
+    - 6258
+    - 7005
+  label: 經驗方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 5018
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9d2
+    span:
+    - body
+    - 2
+    - 847
+  label: 謝氏蕙庭良方集腋合璧
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9d3
+    span:
+    - body
+    - 847
+    - 1555
+  label: 王氏滄洲古方選注
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9d4
+    span:
+    - body
+    - 1555
+    - 4239
+  label: 柯氏韻怕名醫方論
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9d5
+    span:
+    - body
+    - 4239
+    - 4532
+  label: 程氏云鵬慈幼筏
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej051_jc_006-d9d6
+    span:
+    - body
+    - 4532
+    - 5018
+  label: 喻氏解後須知
+  type: section
+  level: 2
+hash: sha256:919a271c75ba7541a543a96ddfa53c1c401ede8bd4b1da5113cbef6336780d2f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
