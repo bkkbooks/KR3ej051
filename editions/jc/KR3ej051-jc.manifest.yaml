@@ -27,13 +27,12 @@ assets:
   - {seq: 6, filename: KR3ej051_006-jc.yaml, hash: 'sha256:240103887b27ec799c9a900f4cc3c62b84192fee2234f1fdad3893f5c6f76a90'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ej051_000-jc.markers.yaml, hash: 'sha256:7f239723de02f84c2c263c5a6d58bfe174348a2ba084e2d209dd024554800163'}
-  - {seq: 1, role: markers, filename: assets/KR3ej051_001-jc.markers.yaml, hash: 'sha256:48749fa0b2c1c18bea66a5675f2bdc027710a574448b398d4d5c4a8c0544d3a1'}
-  - {seq: 0, role: markers, filename: assets/KR3ej051_000-jc.markers.yaml, hash: 'sha256:7f239723de02f84c2c263c5a6d58bfe174348a2ba084e2d209dd024554800163'}
-  - {seq: 2, role: markers, filename: assets/KR3ej051_002-jc.markers.yaml, hash: 'sha256:4716cf9accc1d626a3886cea855277c50c69a0c6363d754370672928ec1297ca'}
-  - {seq: 3, role: markers, filename: assets/KR3ej051_003-jc.markers.yaml, hash: 'sha256:8795b0de11e61744420a4bcea761dc105cda825bb840a51c7ad58dfe608ae7c6'}
-  - {seq: 4, role: markers, filename: assets/KR3ej051_004-jc.markers.yaml, hash: 'sha256:81db6944e3cd98885fe9e41e59524a305eb976372e45c0a705fce6a4081e8b8d'}
-  - {seq: 5, role: markers, filename: assets/KR3ej051_005-jc.markers.yaml, hash: 'sha256:0278c035329214ee21b5435fea5d661010bfab7e8e372b9d01b9171ba3356eef'}
-  - {seq: 6, role: markers, filename: assets/KR3ej051_006-jc.markers.yaml, hash: 'sha256:76e3ace6b5d70db78d194499c7d941f08310d58b534cd28b1b052c0abe12bc6b'}
+  - {seq: 1, role: markers, filename: assets/KR3ej051_001-jc.markers.yaml, hash: 'sha256:01f8ad06b5e1ba6363dfbfd62f3848103cd2b71c43a60cef1f05f9a4c42d7c35'}
+  - {seq: 2, role: markers, filename: assets/KR3ej051_002-jc.markers.yaml, hash: 'sha256:1d04ff65ab68f57a48b1f9f80b010f43e2ab36bf7686c8c6dd83f6cf5cbb4c8a'}
+  - {seq: 3, role: markers, filename: assets/KR3ej051_003-jc.markers.yaml, hash: 'sha256:cf00da194e8b74f9e33fff0af5bad1339c10587751e52839754949dc7092a250'}
+  - {seq: 4, role: markers, filename: assets/KR3ej051_004-jc.markers.yaml, hash: 'sha256:cbe3302aaccaffa83c6cef79e46d6c9eb25d1c929c88f4e52d93ad5178bbee44'}
+  - {seq: 5, role: markers, filename: assets/KR3ej051_005-jc.markers.yaml, hash: 'sha256:295841cabefdf27a8639ec1a2c7c35a15ceb38e98c126858ac89fa8e88c8dc00'}
+  - {seq: 6, role: markers, filename: assets/KR3ej051_006-jc.markers.yaml, hash: 'sha256:02dc84cc8040770c7e7e761bd78e93cd85dc36fdb27300d0a8f4ebda5c407ada'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1495,4 +1494,4 @@ table_of_contents:
   label: 喻氏解後須知
   type: section
   level: 2
-hash: sha256:fe4fa273db92d67545de40de241fba5891a07948daad6ca01ec46e3012200492
+hash: sha256:95f4c665ea200723ed61eb8329a427cccf91a3c5621f8fd853d403f713e8830e
